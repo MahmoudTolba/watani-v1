@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.cs.flutter.watani",
+    "sha256_cert_fingerprints": [
+      "75:FB:4F:A0:04:9B:86:35:7B:51:87:20:12:33:EA:7E:3F:38:70:0C:82:79:36:A3:B8:96:6E:50:9E:58:ED:94"
+    ]
+  }
+}]

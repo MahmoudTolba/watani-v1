@@ -1,0 +1,3 @@
+- There is no endpoint to fetch merchant data in the collection. [ 58, 59 ] in test sheet
+- Make socket only work when the chat is opened only.
+- Is password must be digits only?

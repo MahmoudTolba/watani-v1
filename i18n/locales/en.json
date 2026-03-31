@@ -1,0 +1,1111 @@
+{
+  "site": {
+    "title": "Wattani",
+    "language": "English",
+    "home": "Home"
+  },
+  "auth": {
+    "welcome_to_wattani": "Welcome to Wattani",
+    "email": "Email",
+    "email_placeholder": "Enter your email",
+    "password": "Password",
+    "password_placeholder": "Enter your password",
+    "name": "Name",
+    "name_placeholder": "Enter your name",
+    "dont_have_account": "Don't Have An Account?",
+    "new_account": "New Account",
+    "login": {
+      "title": "Login",
+      "welcome_back": "Welcome Back to Wattani",
+      "subtitle": "Everything You Need To Support Your Clients <br> And Grow Your Impact — Right At Your <br> Fingertips.",
+      "slogan": {
+        "title": "Your Gateway to Professional <br> Care",
+        "subtitle": "Deliver expert support, manage your sessions, </br> and guide clients on their wellness journey </br> — all in one place."
+      },
+      "redirect_sentence": {
+        "text": "Don't have an account?",
+        "link": "New Account"
+      }
+    },
+    "register": {
+      "title": "Register",
+      "welcome_to_wattani": "Welcome to Wattani",
+      "subtitle": "Everything You Need To Support Your Clients <br> And Grow Your Impact — Right At Your <br> Fingertips.",
+      "slogan": {
+        "title": "Your Gateway to Professional <br> Care",
+        "subtitle": "Deliver expert support, manage your sessions, </br> and guide clients on their wellness journey </br> — all in one place."
+      },
+      "redirect_sentence": {
+        "text": "Already have an account?",
+        "link": "Login"
+      },
+      "choose_type": {
+        "title": "Choose Your Account Type",
+        "subtitle": "Let us know how you’ll be using Wattani — as an independent expert or as a registered Medical <br> Center.",
+        "type": {
+          "hospital-medical-center": "Hospital / Medical Center",
+          "individual-expert": "Individual Expert",
+          "distributors-sector": "Distributors Sector"
+        }
+      }
+    },
+    "forget_password": {
+      "title": "Forget Password?"
+    }
+  },
+  "login": {
+    "title": "Sign in",
+    "phone_label": "Phone number",
+    "phone_placeholder": "Phone number",
+    "password_label": "Password",
+    "password_placeholder": "Password",
+    "forgot_password": "Forgot password?",
+    "submit": "Sign in",
+    "loading": "Signing in...",
+    "continue_as_visitor": "Continue as guest",
+    "no_account": "Don’t have an account?",
+    "create_account": "Create account",
+    "invalid_phone": "Phone number is invalid",
+    "generic_error": "Something went wrong, please try again",
+    "hide_password": "Hide password",
+    "show_password": "Show password"
+  },
+  "forgot-password": {
+    "title": "Reset Password",
+    "phone_label": "Phone Number",
+    "phone_placeholder": "Phone Number",
+    "submit": "Reset Password",
+    "sending": "Sending...",
+    "errors": {
+      "invalid_phone": "Please enter a valid phone number",
+      "send_failed": "An error occurred while sending verification code"
+    },
+    "success": {
+      "code_sent": "Verification code sent successfully"
+    }
+  },
+  "pass-otp": {
+    "title": "Verification Code",
+    "description": "Please enter the verification code sent to your phone to reset your password",
+    "verifying": "Verifying...",
+    "verify": "Verify",
+    "time_remaining": "Time remaining: {seconds} seconds",
+    "resend_code": "Resend Code",
+    "phone_sent_to": "Phone sent to",
+    "errors": {
+      "incomplete_info": "Incomplete information. Please return to the previous page",
+      "verification_failed": "An error occurred while verifying the verification code",
+      "invalid_code": "Invalid verification code",
+      "resend_failed": "An error occurred while resending the code"
+    },
+    "success": {
+      "code_verified": "Verification code verified successfully",
+      "code_resent": "Verification code resent successfully"
+    }
+  },
+  "new-password": {
+    "title": "Reset Password",
+    "password_label": "Password",
+    "password_placeholder": "Password",
+    "confirm_password_label": "Confirm Password",
+    "confirm_password_placeholder": "Confirm Password",
+    "hide_password": "Hide password",
+    "show_password": "Show password",
+    "submit": "Reset Password",
+    "loading": "Resetting password...",
+    "errors": {
+      "incomplete_info": "Incomplete information. Please return to the previous page",
+      "reset_failed": "An error occurred while resetting password",
+      "reset_error": "An error occurred while resetting password"
+    },
+    "success": {
+      "password_reset": "Password reset successfully"
+    }
+  },
+  "register-otp": {
+    "title": "Verification Code",
+    "description": "Please enter the activation code sent to your phone to confirm the phone number sent to",
+    "activate_account": "Activate Account",
+    "time_remaining": "Time remaining: {seconds} seconds",
+    "resend_code": "Resend Code",
+    "phone_sent_to": "Phone sent to"
+  },
+  "register": {
+    "title": "Create Account",
+    "client_name": "Client Name",
+    "client_name_placeholder": "Client",
+    "phone_number": "Phone Number",
+    "phone_number_placeholder": "Phone Number",
+    "email": "Email",
+    "email_placeholder": "Email",
+    "city": "City",
+    "city_placeholder": "Select City",
+    "city_loading": "Loading...",
+    "location": "Select Location",
+    "location_placeholder": "Select Location",
+    "password": "Password",
+    "password_placeholder": "Password",
+    "confirm_password": "Confirm Password",
+    "confirm_password_placeholder": "Confirm Password",
+    "accept_terms": "I agree to the terms and conditions",
+    "accept_terms_prefix": "I agree to",
+    "accept_terms_link": "the terms and conditions",
+    "submit_button": "Create Account",
+    "submitting": "Creating account...",
+    "already_have_account": "Already have an account?",
+    "login_link": "Login",
+    "validation": {
+      "name_required": "Please enter client name",
+      "phone_required": "Phone number is required",
+      "phone_invalid": "Invalid phone number",
+      "phone_saudi_format": "Phone number must be 9 digits starting with 5 or 1",
+      "phone_exactly_nine": "Phone number must be exactly 9 digits",
+      "city_required": "City is required",
+      "location_required": "Location is required",
+      "password_min": "Password must contain at least 8 digits or characters",
+      "password_mismatch": "Passwords do not match",
+      "confirm_password_required": "Confirm password is required",
+      "email_invalid": "Email address is invalid",
+      "terms_required": "You must agree to the terms and conditions",
+      "image_invalid": "Please select an image",
+      "image_size": "Image size must be less than 5MB"
+    },
+    "errors": {
+      "general": "An error occurred while creating the account. Please try again.",
+      "registration_failed": "An error occurred while creating the account",
+      "email_used": "Email is already in use",
+      "phone_used": "Phone number is already in use",
+      "invalid_credentials": "Invalid credentials",
+      "account_exists": "Account already exists"
+    },
+    "success": {
+      "account_created": "Account created successfully!"
+    }
+  },
+  "inputs": {
+    "profile_picture": {
+      "label": "Profile Picture",
+      "placeholder": "Upload your profile picture",
+      "required": "Profile picture is required"
+    },
+    "email": {
+      "label": "Email Address",
+      "placeholder": "Enter your email",
+      "required": "Email Address is required",
+      "invalid": "Email Address is invalid. Example: "
+    },
+    "firstname": {
+      "label": "First Name",
+      "placeholder": "Enter your first name"
+    },
+    "lastname": {
+      "label": "Last Name",
+      "placeholder": "Enter your last name"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Enter your password"
+    },
+    "details": {
+      "label": "Details",
+      "placeholder": "Enter your details"
+    },
+    "provider_type": {
+      "label": "Provider Type",
+      "placeholder": "Select provider type",
+      "required": "Provider type is required"
+    },
+    "hospital_name": {
+      "label": "Hospital / Medical Center Name",
+      "placeholder": "Enter hospital or medical center name"
+    },
+    "license_number": {
+      "label": "License Number",
+      "placeholder": "Enter license number"
+    },
+    "address": {
+      "label": "Address",
+      "placeholder": "Enter address"
+    },
+    "specialization": {
+      "label": "Specialization",
+      "placeholder": "Enter your specialization"
+    },
+    "certification_number": {
+      "label": "Certification Number",
+      "placeholder": "Enter certification number"
+    },
+    "years_of_experience": {
+      "label": "Years of Experience",
+      "placeholder": "Enter years of experience"
+    },
+    "company_name": {
+      "label": "Company Name",
+      "placeholder": "Enter company name"
+    },
+    "tax_id": {
+      "label": "Tax ID",
+      "placeholder": "Enter tax ID"
+    },
+    "commercial_registration": {
+      "label": "Commercial Registration",
+      "placeholder": "Enter commercial registration number"
+    }
+  },
+  "provider_types": {
+    "hospital": {
+      "label": "Hospital / Medical Center"
+    },
+    "individual_expert": {
+      "label": "Individual Expert"
+    },
+    "distributors_sector": {
+      "label": "Distributors Sector"
+    }
+  },
+  "validation": {
+    "required_with_label": "{field} is required",
+    "email": "The {field} field must be a valid email address",
+    "password": "The {field} field must be at least 8 characters",
+    "min": "{field} must be at least {min} characters",
+    "max": "{field} must be at most {max} characters",
+    "fullName": "Full Name",
+    "firstname": "First Name"
+  },
+  "common": {
+    "choose_language": "Choose Site Language"
+  },
+  "footer": {
+    "copyright": "Wattani © 2025",
+    "all_rights_reserved": "All rights reserved",
+    "description": "This text can be replaced with another text in the same space",
+    "home": "Home",
+    "about-us": "About us",
+    "services": "Services",
+    "contact-us": "Contact us",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "faq": "FAQ",
+    "support": "Support",
+    "app_store": "App Store",
+    "google_play": "Google Play"
+  },
+  "faq_page": {
+    "title": "Frequently Asked Questions",
+    "loading": "Loading...",
+    "retry": "Retry",
+    "load_error": "Failed to load content",
+    "error_message": "An error occurred while loading content. Please try again."
+  },
+  "support": {
+    "title": "Support",
+    "loading": "Loading...",
+    "retry": "Retry",
+    "load_error": "Failed to load content",
+    "error_message": "An error occurred while loading content. Please try again."
+  },
+  "favorites": {
+    "title": "Favorites",
+    "tabs": {
+      "home": "Home",
+      "benefits": "National Benefits",
+      "experts": "National Experts",
+      "courses": "National Courses",
+      "market": "National Market"
+    },
+    "cards": {
+      "home_title": "Large Fishing Rod",
+      "benefits_title": "Professional Fishing Net",
+      "experts_title": "Fish Farming Consultation",
+      "courses_title": "Farm Management Course",
+      "price": "50",
+      "location": "Riyadh City",
+      "time_ago": "6 hours ago",
+      "owner_name": "Mahmoud Abdulaziz"
+    },
+    "login_required": "You must login first",
+    "login_button": "Login",
+    "loading": "Loading favorites...",
+    "retry": "Retry",
+    "empty": "No items in favorites currently",
+    "save_ad": "Save ad",
+    "fallbacks": {
+      "title": "Title not available",
+      "location": "Location not specified",
+      "user": "User",
+      "time": "Some time ago"
+    },
+    "errors": {
+      "unauthenticated": "Please login to view favorites",
+      "load_error": "An error occurred while loading favorites. Please try again.",
+      "ad_id_missing": "Ad ID not found",
+      "update_error": "An error occurred while updating favorites"
+    },
+    "success": {
+      "removed": "Ad removed from favorites"
+    },
+    "toast": {
+      "error": "Error",
+      "success": "Success"
+    }
+  },
+  "about-us": {
+    "title": "About us",
+    "heading": "Wattani Aquaculture Association",
+    "loading": "Loading...",
+    "fallback_description": "A Saudi cooperative association working to develop and grow the aquaculture sector in the Kingdom of Saudi Arabia, in line with the goals of Saudi Vision 2030 towards achieving food security and environmental sustainability. The association seeks to empower farmers and producers in the field of aquaculture by providing technical and advisory support, promoting innovation in production technologies, and providing a cooperative work environment that contributes to raising the efficiency and quality of local products. \"Wattani\" also works to encourage sustainable projects in inland waters and expand the investment base in this vital sector, to be a fundamental pillar in achieving economic development and providing job opportunities for the local community.",
+    "image_alt": "Fish Image"
+  },
+  "mobile-section": {
+    "title": "Wattani Aquaculture Association",
+    "description": "Wattani Aquaculture Association is a Saudi cooperative association working to develop and grow the aquaculture sector in the Kingdom of Saudi Arabia, in line with the goals of Saudi Vision 2030 towards achieving food security and environmental sustainability.",
+    "loading": "Loading..."
+  },
+  "contact-us": {
+    "title": "Contact Us",
+    "description": "Wattani Aquaculture Association is a Saudi cooperative association working to develop and grow the aquaculture sector in the Kingdom of Saudi Arabia, in line with the goals of Saudi Vision 2030 towards achieving food security and environmental sustainability.",
+    "name": "Name",
+    "name_placeholder": "Enter your name",
+    "phone": "Phone Number",
+    "phone_placeholder": "Enter your phone number",
+    "phone_placeholder_saudi": "5XX XXX XXX",
+    "message": "Message",
+    "message_placeholder": "Type your message here",
+    "submit": "Send Message",
+    "send": "Send",
+    "sending": "Sending...",
+    "subject_prefix": "Contact Form - ",
+    "toast": {
+      "warning": "Warning",
+      "error": "Error",
+      "success": "Success"
+    },
+    "success": {
+      "message_sent": "Your message has been sent successfully. We will contact you soon."
+    },
+    "errors": {
+      "required_fields": "Please fill in all required fields",
+      "name_required": "Name is required",
+      "phone_required": "Phone number is required",
+      "message_required": "Message is required",
+      "phone_saudi": "Saudi phone number must be 9 digits starting with 5",
+      "phone_invalid": "Invalid phone number format",
+      "send_failed": "Failed to send message. Please try again.",
+      "send_error": "An error occurred while sending your message"
+    },
+    "countries": {
+      "sa": "Saudi Arabia",
+      "ae": "United Arab Emirates",
+      "kw": "Kuwait",
+      "qa": "Qatar",
+      "bh": "Bahrain",
+      "om": "Oman",
+      "lb": "Lebanon",
+      "jo": "Jordan",
+      "eg": "Egypt",
+      "ma": "Morocco",
+      "dz": "Algeria",
+      "tn": "Tunisia",
+      "us": "United States",
+      "gb": "United Kingdom",
+      "fr": "France",
+      "de": "Germany",
+      "in": "India",
+      "cn": "China"
+    }
+  },
+  "create-ads": {
+    "title": "Create Ads",
+    "department": "Select Main Department",
+    "sub_department": "Select Subcategory",
+    "sub_department_placeholder": "Select Subcategory",
+    "sub_department_loading": "Loading...",
+    "select_department_first": "Select department first",
+    "select_sub_department": "Select subcategory",
+    "no_sub_departments": "No subcategories",
+    "no_sub_categories_available": "No subcategories available for this department. Please choose another.",
+    "department_placeholder": "Select Department",
+    "title_ar": "Title in Arabic",
+    "title_ar_placeholder": "Enter title in Arabic",
+    "title_en": "Title in English",
+    "title_en_placeholder": "Enter title in English",
+    "cost": "Cost",
+    "cost_placeholder": "Enter cost",
+    "city": "City",
+    "city_placeholder": "Select City",
+    "location": "Location",
+    "location_placeholder": "Enter location",
+    "description_ar": "Description in Arabic",
+    "description_ar_placeholder": "Enter description in Arabic",
+    "description_en": "Description in English",
+    "description_en_placeholder": "Enter description in English",
+    "ad_image": "Attach Images",
+    "ad_image_placeholder": "Attach images",
+    "gallery_images": "Attach Images",
+    "gallery_images_placeholder": "Attach images",
+    "gallery_images_max": "Max 5 images",
+    "attach_image": "Attach image",
+    "images_count": "{count} / 5 images",
+    "max_images_reached": "Maximum limit reached (5 images). Please delete an image to add another.",
+    "max_images_warning": "You can only upload {count} image(s). Maximum is 5 images.",
+    "location_description": "You can link this window to a map or location selection later. Use the buttons",
+    "location_content": "Map content area / location selection",
+    "submit": "Submit",
+    "close": "Close"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "delete_all": "Delete All",
+    "loading": "Loading notifications...",
+    "no_notifications": "No notifications currently",
+    "retry": "Retry",
+    "delete_notification": "Delete Notification",
+    "delete_confirm_title": "Delete Notifications",
+    "delete_confirm_message": "Are you sure you want to delete all notifications?",
+    "confirm_delete": "Confirm Delete",
+    "deleting": "Deleting...",
+    "cancel": "Cancel",
+    "error": {
+      "title": "Error",
+      "loading": "An error occurred while loading notifications. Please try again.",
+      "unauthenticated": "Please login to view notifications",
+      "delete": "An error occurred while deleting the notification",
+      "delete_all": "An error occurred while deleting notifications",
+      "update": "An error occurred while updating the notification"
+    },
+    "success": {
+      "title": "Success",
+      "deleted": "Notification deleted successfully",
+      "deleted_all": "All notifications deleted successfully",
+      "marked_read": "Notification marked as read"
+    },
+    "date": {
+      "now": "Now",
+      "minutes_ago": "{count} minutes ago",
+      "hours_ago": "{count} hours ago",
+      "days_ago": "{count} days ago",
+      "default": "Notification"
+    }
+  },
+  "modals": {
+    "delete_ad": {
+      "title": "Are you sure you want to delete the ad?",
+      "delete_button": "Delete Product",
+      "deleting": "Deleting...",
+      "cancel": "Cancel"
+    },
+    "delete_account": {
+      "title": "Are you sure you want to delete your account?",
+      "yes": "Yes",
+      "no": "No",
+      "deleting": "Deleting..."
+    },
+    "package_payment": {
+      "title": "Select Payment Method",
+      "wallet": "Wallet",
+      "electronic": "Electronic Payment",
+      "confirm": "Confirm",
+      "processing": "Processing..."
+    },
+    "commission_payment": {
+      "title": "Select Payment Method",
+      "wallet": "Wallet",
+      "electronic": "Electronic Payment",
+      "confirm": "Confirm"
+    },
+    "commitment": {
+      "title": "Commitment to pay commission to the administration",
+      "description": "I commit to paying the commission due to the platform administration in accordance with the terms and conditions. I acknowledge that failure to pay may lead to suspension of services until payment is completed.",
+      "confirm": "Agree"
+    },
+    "location": {
+      "title": "Select Location",
+      "close": "Close",
+      "cancel": "Cancel",
+      "save_location": "Save Location",
+      "location_details": "Location Details",
+      "latitude": "Latitude:",
+      "longitude": "Longitude:",
+      "address": "Address:",
+      "confirm": "Confirm"
+    },
+    "logout": {
+      "title": "Are you sure you want to log out?",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "charge_wallet": {
+      "title": "Charge",
+      "subtitle": "Charge your wallet",
+      "placeholder": "Charge wallet",
+      "charge": "Charge"
+    },
+    "success": {
+      "default_title": "Subscription successful"
+    }
+  },
+  "packages": {
+    "loading": "Loading packages...",
+    "no_packages": "No packages available at the moment",
+    "retry": "Retry",
+    "subscribe": "Subscribe",
+    "default_package_title": "Consultation Package",
+    "no_features": "No features available for this package",
+    "login_required": "Please log in to view packages.",
+    "load_error": "Failed to load packages. Please try again later."
+  },
+  "profile": {
+    "tabs": {
+      "profile": "Profile",
+      "settings": "Settings",
+      "wallet": "Wallet",
+      "my_ads": "My Ads",
+      "ratings": "My Ratings",
+      "following": "Following",
+      "commission": "App Commission Account",
+      "packages": "My Packages",
+      "subscription": "My Subscription",
+      "faq": "FAQ",
+      "content": "Content",
+      "join_consultant": "Join as Consultant",
+      "contact_us": "Contact Us",
+      "about_us": "About Us",
+      "privacy": "Privacy Policy",
+      "terms": "Terms and Conditions",
+      "complaints": "Complaints",
+      "logout": "Logout"
+    },
+    "content": {
+      "loading": "Loading...",
+      "empty": "No data available at the moment"
+    },
+    "settings": {
+      "personal_info": "Personal Information",
+      "change_mobile": "Change Mobile Number",
+      "change_password": "Change Password",
+      "client_name": "Client Name",
+      "client_name_placeholder": "Client",
+      "mobile_number": "Mobile Number",
+      "mobile_number_placeholder": "Mobile Number",
+      "email": "Email",
+      "email_placeholder": "Email",
+      "city": "City",
+      "select_city": "Select City",
+      "location": "Select Location",
+      "location_placeholder": "Select Location",
+      "save": "Save",
+      "updating": "Updating...",
+      "search_country": "Search for a country...",
+      "loading": "Loading...",
+      "no_countries": "No countries available",
+      "no_results": "No results found"
+    },
+    "profile_tab": {
+      "client_name": "Client Name",
+      "client_name_placeholder": "Client",
+      "mobile_number": "Mobile Number",
+      "mobile_number_placeholder": "Mobile Number",
+      "email": "Email",
+      "email_placeholder": "Email",
+      "city": "City",
+      "select_city": "Select City",
+      "location": "Location",
+      "location_placeholder": "Location",
+      "delete_account": "Delete Account"
+    },
+    "change_mobile": {
+      "verification_code": "Verification Code",
+      "change_mobile_title": "Change Mobile Number",
+      "sending_code": "Sending verification code...",
+      "verifying": "Verifying...",
+      "verify": "Verify",
+      "mobile_number_required": "Mobile Number *",
+      "mobile_number_placeholder": "Mobile Number",
+      "sending": "Sending...",
+      "next": "Next"
+    },
+    "change_password": {
+      "current_password": "Current Password",
+      "current_password_placeholder": "Enter current password",
+      "new_password": "New Password",
+      "new_password_placeholder": "Enter new password",
+      "confirm_password": "Confirm New Password",
+      "confirm_password_placeholder": "Re-enter new password",
+      "updating": "Updating...",
+      "save": "Save"
+    },
+    "my_ads": {
+      "select_department": "Select Department",
+      "select_department_placeholder": "Select Department",
+      "select_sub_department": "Select Sub-Department",
+      "select_sub_department_placeholder": "Select Sub-Department",
+      "loading_sub_categories": "Loading...",
+      "select_department_first": "Select Department First",
+      "no_sub_categories": "No sub-categories available for this department. Please select another department.",
+      "ad_title_ar": "Ad Title in Arabic",
+      "ad_title_ar_placeholder": "Ad Title in Arabic",
+      "ad_title_en": "Ad Title in English",
+      "ad_title_en_placeholder": "Ad Title in English",
+      "ad_cost": "Ad Cost",
+      "cost_placeholder": "Cost",
+      "city": "City",
+      "select_city": "Select City",
+      "location": "Select Location",
+      "location_placeholder": "Select Location",
+      "ad_description_ar": "Ad Description in Arabic",
+      "ad_description_ar_placeholder": "Description",
+      "ad_description_en": "Ad Description in English",
+      "ad_description_en_placeholder": "Description",
+      "attach_images": "Attach Images",
+      "attach_images_max": "Attach Images (Max 5 images)",
+      "max_5_images": "(Max 5 images)",
+      "sending": "Sending...",
+      "edit": "Edit",
+      "add": "Add",
+      "back": "Back",
+      "search_ads": "Search ads...",
+      "add_new_ad": "Add New Ad",
+      "all_departments": "All Departments",
+      "all_sub_departments": "All Sub-Departments",
+      "reset": "Reset",
+      "loading_ads": "Loading ads...",
+      "no_results": "No results",
+      "no_ads": "No ads",
+      "add_new_ad_button": "Add New Ad",
+      "ratings_count": "{count} ratings",
+      "validation": {
+        "department_required": "Please select a department",
+        "sub_department_required": "Please select a sub-department",
+        "title_ar_required": "Please enter ad title in Arabic",
+        "title_en_required": "Please enter ad title in English",
+        "cost_required": "Please enter ad cost",
+        "city_required": "Please select a city",
+        "location_required": "Please select a location",
+        "description_ar_required": "Please enter ad description in Arabic",
+        "description_en_required": "Please enter ad description in English",
+        "image_required": "Please attach an image for the ad"
+      }
+    },
+    "complaints": {
+      "complaint_number": "Complaint #{number}",
+      "complaint_details": "Complaint Details",
+      "complaint_number_label": "Complaint Number",
+      "complaint_date": "Complaint Date",
+      "complaint_subject": "Complaint Subject",
+      "no_subject": "No subject",
+      "complaint_status": "Complaint Status",
+      "description": "Description",
+      "no_description": "No description available",
+      "admin_response": "Admin Response",
+      "loading": "Loading...",
+      "empty": "No complaints available",
+      "new_button": "New Complaint"
+    },
+    "ratings_list": {
+      "loading": "Loading ratings...",
+      "empty": "No ratings yet",
+      "customer_label": "Customer rating",
+      "retry": "Retry"
+    },
+    "contact_us": {
+      "message_title": "Message Title",
+      "title_placeholder": "Title",
+      "message_text": "Message Text",
+      "text_placeholder": "Message Text",
+      "send": "Send",
+      "sending": "Sending...",
+      "fill_all_fields": "Please fill in all fields",
+      "default_user": "User",
+      "sent_success": "Message sent successfully",
+      "send_failed": "Failed to send message",
+      "send_error": "An error occurred while sending the message. Please try again.",
+      "loading_details": "Loading details...",
+      "back": "Back"
+    },
+    "join_consultant": {
+      "cv_label": "Attach CV PDF file",
+      "cv_placeholder": "Attach file",
+      "proof_label": "Attach proof that you are a consultant PDF",
+      "proof_placeholder": "Attach file",
+      "consultation_cost_label": "Consultation Cost",
+      "consultation_cost_placeholder": "Enter cost",
+      "submit_button": "Send Request",
+      "submitting": "Sending..."
+    },
+    "commission": {
+      "total_amount": "Total Amount",
+      "enter_amount": "Enter amount",
+      "calculating_fees": "Calculating fees...",
+      "original_amount": "Original amount: {amount} SAR",
+      "total_after_fees": "Total amount after fees: {amount} SAR",
+      "fee_amount": "Commission amount: {amount} SAR",
+      "pay": "Pay",
+      "processing_payment": "Processing payment...",
+      "validation": {
+        "max_amount": "The amount must not exceed 1,000,000 Saudi Riyals"
+      }
+    },
+    "wallet": {
+      "current_balance": "Your current balance is",
+      "charging": "Charging...",
+      "charge": "Charge"
+    },
+    "errors": {
+      "enter_mobile": "Please enter mobile number",
+      "login_required_password": "Please login before changing password.",
+      "change_password_failed": "Failed to change password",
+      "change_password_error": "An error occurred while changing password. Please try again.",
+      "delete_account_failed": "Failed to delete account",
+      "delete_account_error": "An error occurred while deleting account. Please try again.",
+      "logout_failed": "Failed to log out",
+      "logout_error": "An error occurred while logging out. Please try again.",
+      "wallet_load_error": "An error occurred while loading wallet balance",
+      "enter_valid_amount": "Please enter a valid amount",
+      "charge_wallet_error": "An error occurred while charging wallet",
+      "login_required_charge": "Please login to charge wallet",
+      "calculate_fee_failed": "Failed to calculate fee",
+      "calculate_fee_error": "An error occurred while calculating fee. Please try again.",
+      "payment_failed": "Payment failed",
+      "payment_error": "An error occurred during payment. Please try again.",
+      "send_complaint_failed": "Failed to send complaint",
+      "send_complaint_error": "An error occurred while sending the complaint. Please try again."
+    },
+    "success": {
+      "verification_code_sent": "Verification code sent to current mobile number",
+      "code_verified_mobile_changed": "Code verified successfully and mobile number changed",
+      "personal_info_updated": "Personal information updated successfully",
+      "password_changed": "Password changed successfully",
+      "account_deleted": "Account deleted successfully",
+      "logged_out": "Logged out successfully",
+      "wallet_charged": "Wallet charged successfully",
+      "fee_paid": "Payment successful",
+      "subscription_successful": "Subscription successful"
+    },
+    "cities": {
+      "riyadh": "Riyadh",
+      "jeddah": "Jeddah",
+      "dammam": "Dammam",
+      "makkah": "Makkah",
+      "medina": "Medina"
+    },
+    "toast": {
+      "success": "Success",
+      "error": "Error",
+      "warning": "Warning"
+    },
+    "validation": {
+      "select_image": "Please select an image",
+      "image_size": "Image size must be less than 5MB",
+      "verification_code_length": "Please enter a 4-digit verification code",
+      "valid_mobile": "Please enter a valid mobile number (9 digits)",
+      "password_min_length": "Password must contain 8 characters or digits"
+    },
+    "faq": {
+      "loading": "Loading...",
+      "retry": "Retry",
+      "empty": "No frequently asked questions currently"
+    }
+  },
+  "my-consultation": {
+    "tabs": {
+      "new": "New",
+      "current": "Current",
+      "finished": "Finished",
+      "canceled": "Canceled"
+    },
+    "loading": "Loading...",
+    "empty_state": "No orders in this section",
+    "labels": {
+      "order_number": "Order Number",
+      "status": "Order Status",
+      "department": "Department",
+      "course_name": "Course Name",
+      "location": "Location",
+      "price": "Course Price"
+    },
+    "status": {
+      "new": "Pending",
+      "current": "Accepted",
+      "completed": "Completed",
+      "canceled": "Canceled",
+      "unknown": "Not specified"
+    },
+    "errors": {
+      "unauthenticated": "Please sign in again",
+      "fetch_failed": "Failed to load orders",
+      "generic": "An error occurred while fetching orders"
+    },
+    "fallbacks": {
+      "order_number": "Unspecified",
+      "department": "Wattani Courses"
+    },
+    "detail": {
+      "breadcrumb_root": "My Consultations",
+      "breadcrumb_order": "Order Number",
+      "course_fallback": "Aquaculture course",
+      "description_title": "Order Description",
+      "rating_button": "Rate",
+      "rating_title": "Service Rating",
+      "rating_username": "Username",
+      "rating_placeholder": "Write your rating",
+      "rating_submit": "Rate",
+      "rating_submitting": "Submitting rating...",
+      "rating_score": "{score}.0",
+      "payment_title": "Choose Payment Method",
+      "payment_wallet": "Wallet",
+      "payment_electronic": "Electronic Payment",
+      "payment_confirm": "Confirm",
+      "payment_processing": "Processing...",
+      "cancel_button": "Cancel Order",
+      "cancel_processing": "Cancelling...",
+      "cancel_title": "Cancel Order",
+      "cancel_prompt": "Please choose a cancellation reason:",
+      "cancel_confirm": "Confirm Cancellation",
+      "cancel_close": "Close",
+      "pay_button": "Pay",
+      "warnings": {
+        "select_reason": "Please choose a cancellation reason",
+        "select_payment": "Please choose a payment method",
+        "select_rating": "Please choose a rating and add a comment"
+      },
+      "errors": {
+        "fetch_order": "Failed to fetch order details",
+        "load_order": "An error occurred while loading the order. Please try again.",
+        "cancel": "Failed to cancel the order",
+        "cancel_generic": "An error occurred while cancelling the order",
+        "pay": "Failed to process payment",
+        "pay_generic": "An error occurred while processing payment",
+        "rating_invalid_id": "Invalid order identifier",
+        "rating_submit": "Failed to submit rating",
+        "rating_generic": "An error occurred while submitting the rating. Please try again.",
+        "unauthenticated_rating": "Please log in to submit a rating"
+      },
+      "success": {
+        "cancelled": "Order cancelled successfully",
+        "paid": "Payment processed successfully",
+        "rated": "Rating submitted successfully"
+      },
+      "toasts": {
+        "error": "Error",
+        "success": "Success",
+        "warning": "Warning"
+      }
+    }
+  },
+  "merchant": {
+    "breadcrumb": {
+      "current": "Merchant"
+    },
+    "actions": {
+      "report": "Report",
+      "follow": "Follow",
+      "unfollow": "Unfollow",
+      "follow_loading": "Loading...",
+      "whatsapp": "WhatsApp chat"
+    },
+    "labels": {
+      "consultation_price": "Consultation price",
+      "default_location": "Riyadh - Diriyah - Al Hanouf"
+    },
+    "reviews": {
+      "title": "Reviews",
+      "placeholder": "Write your review here...",
+      "submit": "Submit",
+      "new_user": "New user",
+      "labels": {
+        "very_bad": "Very bad",
+        "bad": "Fair",
+        "good": "Good",
+        "very_good": "Very good",
+        "excellent": "Excellent"
+      },
+      "validation": {
+        "select_rating": "Please choose a rating first",
+        "enter_comment": "Please write a comment"
+      },
+      "success": {
+        "added": "Review added successfully"
+      },
+      "errors": {
+        "add_failed": "Failed to add review",
+        "add_generic": "An error occurred while adding the review"
+      }
+    },
+    "toasts": {
+      "warning": "Warning",
+      "error": "Error",
+      "success": "Success"
+    },
+    "errors": {
+      "login_required": "Please log in to view merchant data",
+      "fetch_failed": "Failed to fetch merchant data",
+      "fetch_generic": "An error occurred while fetching merchant data"
+    },
+    "follow": {
+      "success_follow": "Followed successfully",
+      "success_unfollow": "Unfollowed successfully",
+      "errors": {
+        "update_failed": "Failed to update follow status",
+        "update_generic": "An error occurred while updating follow status"
+      }
+    },
+    "payment": {
+      "success": "Payment process started successfully",
+      "errors": {
+        "failed": "Failed to start payment process",
+        "generic": "An error occurred while starting payment process. Please try again."
+      }
+    },
+    "tabs": {
+      "benefits": "Wattani benefits",
+      "experts": "Wattani experts",
+      "courses": "Wattani courses"
+    },
+    "product_tabs": {
+      "all": "All",
+      "section1": "Section one",
+      "section2": "Section two",
+      "section3": "Section three"
+    }
+  },
+  "services": {
+    "loading": "Loading...",
+    "no_items": "No items available currently",
+    "all_regions": "All Regions",
+    "filter": "Filter",
+    "show_map": "Show Map",
+    "show_list": "Show List",
+    "show_grid": "Show Grid",
+    "regions": "Regions",
+    "price": "Price",
+    "highest_price": "Highest Price",
+    "lowest_price": "Lowest Price",
+    "rating": "Rating",
+    "highest_rating": "Highest Rating",
+    "lowest_rating": "Lowest Rating",
+    "city": "City",
+    "select_city": "Select City",
+    "nearest": "Nearest",
+    "select_location": "Select Location",
+    "latest": "Latest",
+    "login_required": "You must login first",
+    "login": "Login",
+    "all": "All",
+    "consultation_price": "Consultation price",
+    "follow": "Follow",
+    "user": "User",
+    "time_ago": {
+      "less_than_hour": "Less than an hour ago",
+      "hours": "{count} hours ago",
+      "days": "{count} days ago",
+      "weeks": "{count} weeks ago",
+      "default": "6 hours ago"
+    },
+    "fallback_tabs": {
+      "home": "Home",
+      "benefits": "National Benefits",
+      "experts": "National Experts",
+      "courses": "National Courses"
+    }
+  },
+  "chat": {
+    "title": "Messages",
+    "loading": "Loading...",
+    "loading_messages": "Loading messages...",
+    "retry": "Retry",
+    "no_conversations": "No conversations",
+    "no_messages": "No messages yet",
+    "select_conversation": "Select a conversation",
+    "online_now": "Online now",
+    "connected_websocket": "Connected via WebSocket",
+    "using_polling": "Using Polling",
+    "live": "⚡ Live",
+    "polling": "🔄 Polling",
+    "now": "Now",
+    "type_message": "Type your message here...",
+    "user": "User",
+    "errors": {
+      "login_required": "Please login to access conversations",
+      "login_again": "Please login again",
+      "load_conversations_failed": "Failed to load conversations",
+      "load_conversations_error": "An error occurred while loading conversations. Please try again.",
+      "login_required_messages": "Please login",
+      "create_conversation_failed": "Failed to create conversation",
+      "create_conversation_error": "An error occurred while creating conversation",
+      "login_required_create": "Please login to create conversation",
+      "send_message_failed": "Failed to send message",
+      "send_message_error": "An error occurred while sending message",
+      "login_required_send": "Please login to send messages"
+    }
+  },
+  "report_modal": {
+    "reason_label": "Report Reason",
+    "reason_placeholder": "Report Reason",
+    "details_label": "Report Details",
+    "details_placeholder": "Report Details",
+    "submit": "Send"
+  },
+  "share_modal": {
+    "title": "Share Product",
+    "close": "Close",
+    "link_label": "Product Link",
+    "copy": "Copy Link",
+    "copied": "Copied",
+    "share_via": "Share via",
+    "success": "Success",
+    "error": "Error",
+    "copy_success": "Link copied successfully",
+    "copy_failed": "Failed to copy link"
+  },
+  "product": {
+    "breadcrumb": {
+      "product": "Product",
+      "tabs": {
+        "home": "Home",
+        "benefits": "National Benefits",
+        "experts": "National Experts",
+        "courses": "National Courses",
+        "default": "Products"
+      }
+    },
+    "seller": {
+      "location": "Riyadh City",
+      "whatsapp": "WhatsApp chat",
+      "phone": "Advertiser phone number"
+    },
+    "actions": {
+      "message": "Message",
+      "report": "Report",
+      "share": "Share",
+      "follow": "Follow",
+      "unfollow": "Unfollow",
+      "loading": "Loading..."
+    },
+    "details": {
+      "location1": "Riyadh - Diriyah - Al Hanouf",
+      "location2": "21 Ibrahim Al-Zawi Street, Riyadh",
+      "date_time": "13/4/2025 - 10:09 AM"
+    },
+    "toasts": {
+      "warning": "Warning",
+      "error": "Error",
+      "success": "Success",
+      "auth_error": "Authentication Error"
+    },
+    "errors": {
+      "login_required_report": "You must login to submit a report",
+      "report_failed": "Failed to send report",
+      "report_generic": "An error occurred while sending the report. Please try again.",
+      "login_required_follow": "You must login to follow users",
+      "follow_update_failed": "Failed to update follow status",
+      "follow_update_generic": "An error occurred while updating follow status. Please try again.",
+      "auth_required": "You must login through the API. Please login first."
+    },
+    "success": {
+      "report_sent": "Report sent successfully",
+      "follow_success": "Followed successfully",
+      "unfollow_success": "Unfollowed successfully"
+    }
+  },
+  "notification": "notification"
+}

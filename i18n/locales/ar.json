@@ -1,0 +1,1006 @@
+{
+  "site": {
+    "title": "جمعية وطنى للاستزراع المائي",
+    "language": "العربية",
+    "home": "الرئيسية",
+    "welcome_back": "مرحبا في جمعية وطنى للاستزراع المائي"
+  },
+  "Auth": {
+    "email": "البريد الإلكتروني",
+    "email_placeholder": "أدخل بريدك الإلكتروني",
+    "password": "كلمة المرور",
+    "password_placeholder": "أدخل كلمة المرور",
+    "name": "الاسم",
+    "name_placeholder": "أدخل اسمك",
+    "login": "تسجيل الدخول"
+  },
+  "login": {
+    "title": "تسجيل الدخول",
+    "phone_label": "رقم الجوال",
+    "phone_placeholder": "رقم الجوال",
+    "password_label": "كلمة المرور",
+    "password_placeholder": "كلمة المرور",
+    "forgot_password": "هل نسيت كلمة المرور",
+    "submit": "تسجيل",
+    "loading": "جاري تسجيل الدخول...",
+    "continue_as_visitor": "الاستمرار كزائر",
+    "no_account": "ليس لديك حساب؟",
+    "create_account": "إنشاء حساب",
+    "invalid_phone": "رقم الجوال غير صحيح",
+    "generic_error": "حدث خطأ ما، الرجاء المحاولة مرة أخرى",
+    "hide_password": "إخفاء كلمة المرور",
+    "show_password": "إظهار كلمة المرور"
+  },
+  "forgot-password": {
+    "title": "اعادة تعيين كلمة مرور",
+    "phone_label": "رقم الجوال",
+    "phone_placeholder": "رقم الجوال",
+    "submit": "اعادة تعيين كلمة مرور",
+    "sending": "جاري الإرسال...",
+    "errors": {
+      "invalid_phone": "الرجاء إدخال رقم جوال صحيح",
+      "send_failed": "حدث خطأ أثناء إرسال رمز التحقق"
+    },
+    "success": {
+      "code_sent": "تم إرسال رمز التحقق بنجاح"
+    }
+  },
+  "pass-otp": {
+    "title": "كود التحقيق",
+    "description": "برجاء إدخال كود التحقق المرسل لجوالك لإعادة تعيين كلمة المرور",
+    "verifying": "جاري التحقق...",
+    "verify": "تحقق",
+    "time_remaining": "الوقت المتبقي: {seconds} ثانية",
+    "resend_code": "إعادة إرسال الكود",
+    "phone_sent_to": "الجوال المرسل له",
+    "errors": {
+      "incomplete_info": "معلومات غير مكتملة. يرجى العودة إلى الصفحة السابقة",
+      "verification_failed": "حدث خطأ أثناء التحقق من رمز التحقق",
+      "invalid_code": "رمز التحقق غير صحيح",
+      "resend_failed": "حدث خطأ أثناء إعادة إرسال الكود"
+    },
+    "success": {
+      "code_verified": "تم التحقق من رمز التحقق بنجاح",
+      "code_resent": "تم إعادة إرسال رمز التحقق بنجاح"
+    }
+  },
+  "new-password": {
+    "title": "اعادة تعيين كلمة مرور",
+    "password_label": "كلمة المرور",
+    "password_placeholder": "كلمة المرور",
+    "confirm_password_label": "تأكيد كلمة المرور",
+    "confirm_password_placeholder": "تأكيد كلمة المرور",
+    "hide_password": "إخفاء كلمة المرور",
+    "show_password": "إظهار كلمة المرور",
+    "submit": "اعادة تعيين كلمة مرور",
+    "loading": "جاري إعادة التعيين...",
+    "errors": {
+      "incomplete_info": "معلومات غير مكتملة. يرجى العودة إلى الصفحة السابقة",
+      "reset_failed": "حدث خطأ أثناء إعادة تعيين كلمة المرور",
+      "reset_error": "حدث خطأ أثناء إعادة تعيين كلمة المرور"
+    },
+    "success": {
+      "password_reset": "تم إعادة تعيين كلمة المرور بنجاح"
+    }
+  },
+  "register-otp": {
+    "title": "كود التحقق",
+    "description": "برجاء إدخال كود التفعيل المرسل لجوالك لتأكيد رقم الجوال المرسل اليه",
+    "activate_account": "تفعيل الحساب",
+    "time_remaining": "الوقت المتبقي: {seconds} ثانية",
+    "resend_code": "إعادة إرسال الكود",
+    "phone_sent_to": "الجوال المرسل له"
+  },
+  "register": {
+    "title": "انشاء حساب",
+    "client_name": "اسم العميل",
+    "client_name_placeholder": "العميل",
+    "phone_number": "رقم الجوال",
+    "phone_number_placeholder": "رقم الجوال",
+    "email": "البريد الإلكتروني",
+    "email_placeholder": "البريد الإلكتروني",
+    "city": "المدينة",
+    "city_placeholder": "اختر المدينة",
+    "city_loading": "جاري التحميل...",
+    "location": "تحديد الموقع",
+    "location_placeholder": "تحديد الموقع",
+    "password": "كلمة المرور",
+    "password_placeholder": "كلمة المرور",
+    "confirm_password": "تأكيد كلمة المرور",
+    "confirm_password_placeholder": "تأكيد كلمة المرور",
+    "accept_terms": "أوافق على الشروط والاحكام",
+    "accept_terms_prefix": "أوافق علي",
+    "accept_terms_link": "الشروط والاحكام",
+    "submit_button": "انشاء حساب",
+    "submitting": "جاري إنشاء الحساب...",
+    "already_have_account": "لديك حساب بالفعل؟",
+    "login_link": "تسجيل دخول",
+    "validation": {
+      "name_required": "الرجاء إدخال اسم العميل",
+      "phone_required": "رقم الجوال مطلوب",
+      "phone_invalid": "رقم الجوال غير صحيح",
+      "phone_saudi_format": "يجب أن يكون رقم الجوال 9 أرقام تبدأ بـ 5 أو 1",
+      "phone_exactly_nine": "يجب أن يكون رقم الجوال 9 أرقام بالضبط",
+      "city_required": "المدينة مطلوبة",
+      "location_required": "الموقع مطلوب",
+      "password_min": "كلمة المرور يجب أن تحتوي على 8 أحرف أو أرقام على الأقل",
+      "password_mismatch": "كلمتا المرور غير متطابقتين",
+      "confirm_password_required": "تأكيد كلمة المرور مطلوب",
+      "email_invalid": "البريد الإلكتروني غير صحيح",
+      "terms_required": "يجب الموافقة على الشروط والأحكام",
+      "image_invalid": "الرجاء اختيار صورة",
+      "image_size": "حجم الصورة يجب أن يكون أقل من 5 ميجابايت"
+    },
+    "errors": {
+      "general": "حدث خطأ أثناء إنشاء الحساب. الرجاء المحاولة مرة أخرى.",
+      "registration_failed": "حدث خطأ أثناء إنشاء الحساب",
+      "email_used": "البريد الالكتروني مستخدم من قبل",
+      "phone_used": "رقم الجوال مستخدم من قبل",
+      "invalid_credentials": "بيانات الدخول غير صحيحة",
+      "account_exists": "الحساب موجود بالفعل"
+    },
+    "success": {
+      "account_created": "تم إنشاء الحساب بنجاح!"
+    }
+  },
+  "validation": {
+    "required_with_label": "{field} مطلوب",
+    "email": "يجب أن يكون {field} بريد إلكتروني صحيح",
+    "min": "يجب أن يكون {field} على الأقل {min} أحرف",
+    "max": "يجب أن يكون {field} على الأكثر {max} حرف",
+    "fullName": "الاسم الكامل"
+  },
+  "common": {
+    "choose_language": "اختر لغة الموقع"
+  },
+  "footer": {
+    "copyright": "جمعية وطنى للاستزراع المائي © 2025",
+    "all_rights_reserved": "جميع الحقوق محفوظة",
+    "description": "هذا النص يمكن استبداله بنص آخر في نفس المساحة",
+    "home": "الرئيسية",
+    "about-us": "من نحن",
+    "services": "الخدمات",
+    "contact-us": "تواصل معنا",
+    "privacy": "سياسة الخصوصية",
+    "terms": "الشروط والأحكام",
+    "faq": "الأسئلة المتكررة",
+    "support": "عن المنصة",
+    "app_store": "متجر التطبيقات",
+    "google_play": "جوجل بلاي"
+  },
+  "faq_page": {
+    "title": "الأسئلة المتكررة",
+    "loading": "جاري التحميل...",
+    "retry": "إعادة المحاولة",
+    "load_error": "فشل في تحميل المحتوى",
+    "error_message": "حدث خطأ أثناء تحميل المحتوى. الرجاء المحاولة مرة أخرى."
+  },
+  "support": {
+    "title": "عن المنصة",
+    "loading": "جاري التحميل...",
+    "retry": "إعادة المحاولة",
+    "load_error": "فشل في تحميل المحتوى",
+    "error_message": "حدث خطأ أثناء تحميل المحتوى. الرجاء المحاولة مرة أخرى."
+  },
+  "favorites": {
+    "title": "المفضلة",
+    "tabs": {
+      "home": "الرئيسية",
+      "benefits": "منافع الوطني",
+      "experts": "خبراء وطني",
+      "courses": "دورات وطني",
+      "market": "السوق الوطني"
+    },
+    "cards": {
+      "home_title": "سنارة سمك كبيرة",
+      "benefits_title": "شبكة صيد احترافية",
+      "experts_title": "استشارة تربية أسماك",
+      "courses_title": "دورة إدارة المزارع",
+      "price": "50",
+      "location": "مدينة الرياض",
+      "time_ago": "منذ ٦ ساعات",
+      "owner_name": "محمود عبد العزيز"
+    },
+    "login_required": "يجب تسجيل الدخول اولا",
+    "login_button": "تسجيل الدخول",
+    "loading": "جاري تحميل المفضلة...",
+    "retry": "إعادة المحاولة",
+    "empty": "لا توجد عناصر في المفضلة حاليا",
+    "save_ad": "حفظ الإعلان",
+    "fallbacks": {
+      "title": "عنوان غير متاح",
+      "location": "موقع غير محدد",
+      "user": "مستخدم",
+      "time": "منذ وقت"
+    },
+    "errors": {
+      "unauthenticated": "يرجى تسجيل الدخول لعرض المفضلة",
+      "load_error": "حدث خطأ أثناء تحميل المفضلة. الرجاء المحاولة مرة أخرى.",
+      "ad_id_missing": "معرف الإعلان غير موجود",
+      "update_error": "حدث خطأ أثناء تحديث المفضلة"
+    },
+    "success": {
+      "added": "تمت إضافة الإعلان إلى المفضلة",
+      "removed": "تم إزالة الإعلان من المفضلة"
+    },
+    "toast": {
+      "error": "خطأ",
+      "success": "نجح"
+    }
+  },
+  "about-us": {
+    "title": "من نحن",
+    "heading": "جمعية وطني للاستزراع المائي",
+    "loading": "جاري التحميل...",
+    "fallback_description": "هي جمعية تعاونية سعودية تعمل على تطوير وتنمية قطاع الاستزراع المائي في المملكة العربية السعودية، بما يواكب أهداف رؤية المملكة 2030 نحو تحقيق الأمن الغذائي والاستدامة البيئية. تسعى الجمعية إلى تمكين المزارعين والمنتجين في مجال الاستزراع المائي من خلال تقديم الدعم الفني والإرشادي، وتعزيز الابتكار في تقنيات الإنتاج، وتوفير بيئة عمل تعاونية تسهم في رفع كفاءة وجودة المنتجات المحلية. كما تعمل \"وطني\" على تشجيع المشاريع المستدامة في المياه الداخلية وتوسيع قاعدة الاستثمارات في هذا القطاع الحيوي، لتكون ركيزة أساسية في تحقيق التنمية الاقتصادية وتوفير فرص العمل للمجتمع المحلي.",
+    "image_alt": "صورة الأسماك"
+  },
+  "mobile-section": {
+    "title": "جمعية وطني للاستزراع المائي",
+    "description": "جمعية وطني للاستزراع المائي هي جمعية تعاونية سعودية تعمل على تطوير وتنمية قطاع الاستزراع المائي في المملكة العربية السعودية، بما يواكب أهداف رؤية المملكة 2030 نحو تحقيق الأمن الغذائي والاستدامة البيئية.",
+    "loading": "جاري التحميل..."
+  },
+  "contact-us": {
+    "title": "تواصل معنا",
+    "description": "جمعية وطني للاستزراع المائي هي جمعية تعاونية سعودية تعمل على تطوير وتنمية قطاع الاستزراع المائي في المملكة العربية السعودية، بما يواكب أهداف رؤية المملكة 2030 نحو تحقيق الأمن الغذائي والاستدامة البيئية.",
+    "name": "الاسم",
+    "name_placeholder": "أدخل اسمك",
+    "phone": "رقم الجوال",
+    "phone_placeholder": "أدخل رقم جوالك",
+    "phone_placeholder_saudi": "5XX XXX XXX",
+    "message": "الرسالة",
+    "message_placeholder": "اكتب رسالتك هنا",
+    "submit": "إرسال الرسالة",
+    "send": "إرسال",
+    "sending": "جاري الإرسال...",
+    "subject_prefix": "رسالة من",
+    "errors": {
+      "required_fields": "يرجى ملء جميع الحقول المطلوبة",
+      "name_required": "الاسم مطلوب",
+      "phone_required": "رقم الجوال مطلوب",
+      "message_required": "الرسالة مطلوبة",
+      "phone_saudi": "رقم الجوال حاليا يجب أن يتكون من 9 أرقام",
+      "phone_invalid": "يرجى إدخال رقم صحيح",
+      "send_failed": "فشل في إرسال الرسالة",
+      "send_error": "حدث خطأ أثناء إرسال الرسالة. الرجاء المحاولة مرة أخرى."
+    },
+    "success": {
+      "message_sent": "تم إرسال الرسالة بنجاح!"
+    },
+
+    "subject_prefixx": "نموذج الاتصال - ",
+    "toast": {
+      "warning": "تحذير",
+      "error": "خطأ",
+      "success": "نجاح"
+    },
+    "success": {
+      "message_sent": "تم إرسال رسالتك بنجاح. سنتواصل معك قريباً."
+    },
+    "errors": {
+      "required_fields": "الرجاء ملء جميع الحقول المطلوبة",
+      "name_required": "الاسم مطلوب",
+      "phone_required": "رقم الجوال مطلوب",
+      "message_required": "الرسالة مطلوبة",
+      "phone_saudi": "يجب أن يتكون رقم الجوال السعودي من 9 أرقام ويبدأ بالرقم 5",
+      "phone_invalid": "صيغة رقم الجوال غير صحيحة",
+      "send_failed": "فشل إرسال الرسالة. يرجى المحاولة مرة أخرى.",
+      "send_error": "حدث خطأ أثناء إرسال رسالتك"
+    },
+    "countries": {
+      "sa": "السعودية",
+      "ae": "الإمارات",
+      "kw": "الكويت",
+      "qa": "قطر",
+      "bh": "البحرين",
+      "om": "عمان",
+      "lb": "لبنان",
+      "jo": "الأردن",
+      "eg": "مصر",
+      "ma": "المغرب",
+      "dz": "الجزائر",
+      "tn": "تونس",
+      "us": "الولايات المتحدة",
+      "gb": "المملكة المتحدة",
+      "fr": "فرنسا",
+      "de": "ألمانيا",
+      "in": "الهند",
+      "cn": "الصين"
+    }
+  },
+  "create-ads": {
+    "title": "اضافة اعلان",
+    "department": "تحديد القسم الرئيسى",
+    "sub_department": "تحديد القسم الفرعي",
+    "sub_department_placeholder": "اختر القسم الفرعي",
+    "sub_department_loading": "جاري التحميل...",
+    "select_department_first": "اختر القسم أولاً",
+    "select_sub_department": "اختر القسم الفرعي",
+    "no_sub_departments": "لا توجد أقسام فرعية",
+    "no_sub_categories_available": "لا توجد أقسام فرعية متاحة لهذا القسم. يرجى اختيار قسم آخر.",
+    "department_placeholder": "اختر القسم",
+    "title_ar": "اسم الاعلان باللغة العربية",
+    "title_ar_placeholder": "أدخل اسم الاعلان باللغة العربية",
+    "title_en": "اسم الاعلان باللغة الإنجليزية",
+    "title_en_placeholder": "أدخل اسم الاعلان باللغة الإنجليزية",
+    "cost": "تكلفة الاعلان",
+    "cost_placeholder": "أدخل تكلفة الاعلان",
+    "city": "المدينة",
+    "city_placeholder": "اختر المدينة",
+    "location": "تحديد الموقع",
+    "location_placeholder": "أدخل الموقع",
+    "description_ar": "وصف الاعلان باللغة العربية",
+    "description_ar_placeholder": "أدخل وصف الاعلان باللغة العربية",
+    "description_en": "وصف الاعلان باللغة الإنجليزية",
+    "description_en_placeholder": "أدخل وصف الاعلان باللغة الإنجليزية",
+    "ad_image": "ارفاق صور للاعلان",
+    "ad_image_placeholder": "اختر صورة للاعلان",
+    "gallery_images": "ارفاق صور للاعلان",
+    "gallery_images_max": "حد أقصى 5 صور",
+    "attach_image": "إرفاق صورة",
+    "images_count": "{count} / 5 صور",
+    "max_images_reached": "تم الوصول إلى الحد الأقصى (5 صور). يرجى حذف صورة لإضافة أخرى.",
+    "max_images_warning": "يمكنك رفع {count} صورة فقط. الحد الأقصى هو 5 صور.",
+    "location_description": "يمكن ربط هذه النافذة بخريطة أو محدد موقع لاحقًا. استخدم الأزرار",
+    "location_content": "مساحة محتوى الخريطة / اختيار الموقع",
+    "submit": "اضافة اعلان",
+    "close": "إغلاق"
+  },
+  "notifications": {
+    "title": "الإشعارات",
+    "delete_all": "حذف الكل",
+    "loading": "جاري تحميل الإشعارات...",
+    "no_notifications": "لا توجد إشعارات حاليا",
+    "retry": "إعادة المحاولة",
+    "delete_notification": "حذف الإشعار",
+    "delete_confirm_title": "حذف الاشعارات",
+    "delete_confirm_message": "هل انت متأكد من حذف جميع الاشعارات؟",
+    "confirm_delete": "تأكيد حذف الاشعارات",
+    "deleting": "جاري الحذف...",
+    "cancel": "الرجوع",
+    "error": {
+      "title": "خطأ",
+      "loading": "حدث خطأ أثناء تحميل الإشعارات. الرجاء المحاولة مرة أخرى.",
+      "unauthenticated": "يرجى تسجيل الدخول لعرض الإشعارات",
+      "delete": "حدث خطأ أثناء حذف الإشعار",
+      "delete_all": "حدث خطأ أثناء حذف الإشعارات",
+      "update": "حدث خطأ أثناء تحديث الإشعار"
+    },
+    "success": {
+      "title": "نجح",
+      "deleted": "تم حذف الإشعار بنجاح",
+      "deleted_all": "تم حذف جميع الإشعارات بنجاح",
+      "marked_read": "تم تحديد الإشعار كمقروء"
+    },
+    "date": {
+      "now": "الآن",
+      "minutes_ago": "منذ {count} دقيقة",
+      "hours_ago": "منذ {count} ساعة",
+      "days_ago": "منذ {count} يوم",
+      "default": "إشعار"
+    }
+  },
+  "modals": {
+    "delete_ad": {
+      "title": "هل انت متاكد من مسح الاعلان",
+      "delete_button": "حذف المنتج",
+      "deleting": "جاري الحذف...",
+      "cancel": "رجوع"
+    },
+    "delete_account": {
+      "title": "هل انت متاكد من حذف الحساب",
+      "yes": "نعم",
+      "no": "لا",
+      "deleting": "جاري الحذف..."
+    },
+    "package_payment": {
+      "title": "تحديد طريقة الدفع",
+      "wallet": "المحفظة",
+      "electronic": "دفع الكتروني",
+      "confirm": "تأكيد",
+      "processing": "جاري المعالجة..."
+    },
+    "commission_payment": {
+      "title": "تحديد طريقة الدفع",
+      "wallet": "المحفظة",
+      "electronic": "دفع الكتروني",
+      "confirm": "تأكيد"
+    },
+    "commitment": {
+      "title": "تعهد بسداد العمولة إلى الإدارة",
+      "description": "أتعهد بسداد العمولة المستحقة لإدارة المنصة وفق الشروط والأحكام. أقر بأن عدم السداد قد يؤدي إلى إيقاف الخدمات حتى يتم السداد.",
+      "confirm": "موافقة"
+    },
+    "location": {
+      "title": "تحديد الموقع",
+      "close": "إغلاق",
+      "cancel": "إلغاء",
+      "save_location": "حفظ الموقع",
+      "location_details": "تفاصيل الموقع",
+      "latitude": "خط العرض:",
+      "longitude": "خط الطول:",
+      "address": "العنوان:",
+      "confirm": "تأكيد"
+    },
+    "logout": {
+      "title": "هل انت متاكد من تسجيل الخروج",
+      "yes": "نعم",
+      "no": "لا"
+    },
+    "charge_wallet": {
+      "title": "الشحن",
+      "subtitle": "اشحن محفظتك",
+      "placeholder": "شحن المحفظة",
+      "charge": "شحن"
+    },
+    "success": {
+      "default_title": "تم الاشتراك بنجاح"
+    }
+  },
+  "packages": {
+    "loading": "جاري تحميل الباقات...",
+    "no_packages": "لا توجد باقات متاحة حالياً",
+    "retry": "إعادة المحاولة",
+    "subscribe": "اشتراك",
+    "default_package_title": "باقات استشارية",
+    "no_features": "لا توجد مميزات متاحة لهذه الباقة",
+    "login_required": "يرجى تسجيل الدخول لعرض الباقات.",
+    "load_error": "تعذر تحميل الباقات في الوقت الحالي، حاول مرة أخرى لاحقاً."
+  },
+  "profile": {
+    "tabs": {
+      "profile": "الملف الشخصي",
+      "settings": "الإعدادات",
+      "wallet": "المحفظة",
+      "my_ads": "إعلاناتي",
+      "ratings": "تقييماتي",
+      "following": "المتابعة",
+      "commission": "حساب عمولة التطبيق",
+      "packages": "باقاتي",
+      "subscription": "اشتراكي",
+      "faq": "الأسئلة المتكررة",
+      "content": "المحتوى",
+      "join_consultant": "الانضمام كمستشار",
+      "contact_us": "تواصل معنا",
+      "about_us": "عن المنصة",
+      "privacy": "سياسة الاستخدام",
+      "terms": "الشروط والاحكام",
+      "complaints": "الشكاوي المقدمة",
+      "logout": "تسجيل الخروج"
+    },
+    "content": {
+      "loading": "جاري التحميل...",
+      "empty": "لا توجد بيانات متاحة حاليا"
+    },
+    "settings": {
+      "personal_info": "البيانات الشخصية",
+      "change_mobile": "تغيير رقم الجوال",
+      "change_password": "تغيير كلمة المرور",
+      "client_name": "اسم العميل",
+      "client_name_placeholder": "العميل",
+      "mobile_number": "رقم الجوال",
+      "mobile_number_placeholder": "رقم الجوال",
+      "email": "البريد الإلكتروني",
+      "email_placeholder": "البريد الإلكتروني",
+      "city": "المدينة",
+      "select_city": "اختر المدينة",
+      "location": "تحديد الموقع",
+      "location_placeholder": "تحديد الموقع",
+      "save": "حفظ",
+      "updating": "جاري التحديث...",
+      "search_country": "ابحث عن دولة...",
+      "loading": "جاري التحميل...",
+      "no_countries": "لا توجد دول متاحة",
+      "no_results": "لم يتم العثور على نتائج"
+    },
+    "profile_tab": {
+      "client_name": "اسم العميل",
+      "client_name_placeholder": "العميل",
+      "mobile_number": "رقم الجوال",
+      "mobile_number_placeholder": "رقم الجوال",
+      "email": "البريد الإلكتروني",
+      "email_placeholder": "البريد الإلكتروني",
+      "city": "المدينة",
+      "select_city": "اختر المدينة",
+      "location": "تحديد الموقع",
+      "location_placeholder": "تحديد الموقع",
+      "delete_account": "حذف الحساب"
+    },
+    "change_mobile": {
+      "verification_code": "كود التحقق",
+      "change_mobile_title": "تغيير رقم الجوال",
+      "sending_code": "جاري إرسال رمز التحقق...",
+      "verifying": "جاري التحقق...",
+      "verify": "تحقق",
+      "mobile_number_required": "رقم الجوال *",
+      "mobile_number_placeholder": "رقم الجوال",
+      "sending": "جاري الإرسال...",
+      "next": "التالي"
+    },
+    "change_password": {
+      "current_password": "كلمة المرور الحالية",
+      "current_password_placeholder": "أدخل كلمة المرور الحالية",
+      "new_password": "كلمة المرور الجديدة",
+      "new_password_placeholder": "أدخل كلمة المرور الجديدة",
+      "confirm_password": "تأكيد كلمة المرور الجديدة",
+      "confirm_password_placeholder": "أعد إدخال كلمة المرور الجديدة",
+      "updating": "جاري التحديث...",
+      "save": "حفظ"
+    },
+    "my_ads": {
+      "select_department": "تحديد القسم",
+      "select_department_placeholder": "اختر القسم",
+      "select_sub_department": "تحديد القسم الفرعي",
+      "select_sub_department_placeholder": "اختر القسم الفرعي",
+      "loading_sub_categories": "جاري التحميل...",
+      "select_department_first": "اختر القسم أولاً",
+      "no_sub_categories": "لا توجد أقسام فرعية متاحة لهذا القسم. يرجى اختيار قسم آخر.",
+      "ad_title_ar": "اسم الاعلان بالعربية",
+      "ad_title_ar_placeholder": "اسم الاعلان بالعربية",
+      "ad_title_en": "اسم الاعلان بالإنجليزية",
+      "ad_title_en_placeholder": "اسم الاعلان بالإنجليزية",
+      "ad_cost": "تحديد تكلفة الاعلان",
+      "cost_placeholder": "التكلفة",
+      "city": "المدينة",
+      "select_city": "اختر المدينة",
+      "location": "تحديد الموقع",
+      "location_placeholder": "تحديد الموقع",
+      "ad_description_ar": "نص الاعلان بالعربية",
+      "ad_description_ar_placeholder": "وصف",
+      "ad_description_en": "نص الاعلان بالإنجليزية",
+      "ad_description_en_placeholder": "وصف",
+      "attach_images": "ارفاق صور للاعلان",
+      "attach_images_max": "ارفاق صور ( بحد اقصي ٥ صور )",
+      "max_5_images": "(يحد اقصي 5 صور)",
+      "sending": "جاري الإرسال...",
+      "edit": "تعديل",
+      "add": "اضافة",
+      "back": "العودة",
+      "search_ads": "ابحث في الإعلانات...",
+      "add_new_ad": "إضافة إعلان جديد",
+      "all_departments": "جميع الأقسام",
+      "all_sub_departments": "جميع الأقسام الفرعية",
+      "reset": "إعادة تعيين",
+      "loading_ads": "جاري تحميل الإعلانات...",
+      "no_results": "لا توجد نتائج",
+      "no_ads": "لا توجد إعلانات",
+      "add_new_ad_button": "إضافة إعلان جديد",
+      "ratings_count": "{count} تقييم",
+      "validation": {
+        "department_required": "يرجى اختيار القسم",
+        "sub_department_required": "يرجى اختيار القسم الفرعي",
+        "title_ar_required": "يرجى إدخال اسم الإعلان بالعربية",
+        "title_en_required": "يرجى إدخال اسم الإعلان بالإنجليزية",
+        "cost_required": "يرجى إدخال تكلفة الإعلان",
+        "city_required": "يرجى اختيار المدينة",
+        "location_required": "يرجى تحديد الموقع",
+        "description_ar_required": "يرجى إدخال وصف الإعلان بالعربية",
+        "description_en_required": "يرجى إدخال وصف الإعلان بالإنجليزية",
+        "image_required": "يرجى إرفاق صورة للإعلان"
+      }
+    },
+    "complaints": {
+      "complaint_number": "شكوى رقم {number}",
+      "complaint_details": "تفاصيل الشكوى",
+      "complaint_number_label": "رقم الشكوى",
+      "complaint_date": "تاريخ الشكوي",
+      "complaint_subject": "عنوان الشكوي",
+      "no_subject": "لا يوجد عنوان",
+      "complaint_status": "حالة الشكوى",
+      "description": "تفاصيل الشكوى",
+      "no_description": "لا يوجد وصف متاح",
+      "admin_response": "رد الادارة",
+      "loading": "جاري التحميل...",
+      "empty": "لا توجد شكاوى متاحة",
+      "new_button": "شكوى جديدة"
+    },
+    "ratings_list": {
+      "loading": "جاري تحميل التقييمات...",
+      "empty": "لا توجد تقييمات حالياً",
+      "customer_label": "تقييم العميل",
+      "retry": "إعادة المحاولة"
+    },
+    "contact_us": {
+      "message_title": "عنوان الرسالة",
+      "title_placeholder": "عنوان",
+      "message_text": "نص الرسالة",
+      "text_placeholder": "نص الرسالة",
+      "send": "ارسال",
+      "sending": "جاري الإرسال...",
+      "fill_all_fields": "يرجى ملء جميع الحقول",
+      "default_user": "مستخدم",
+      "sent_success": "تم إرسال الرسالة بنجاح",
+      "send_failed": "فشل في إرسال الرسالة",
+      "send_error": "حدث خطأ أثناء إرسال الرسالة. الرجاء المحاولة مرة أخرى.",
+      "loading_details": "جاري تحميل التفاصيل...",
+      "back": "العودة"
+    },
+    "join_consultant": {
+      "cv_label": "ارفاق ملف السير الذاتية PDF",
+      "cv_placeholder": "إرفاق ملف",
+      "proof_label": "ارفاق ما يثبت انه استشاري PDF",
+      "proof_placeholder": "إرفاق ملف",
+      "consultation_cost_label": "تكلفة الاستشارة",
+      "consultation_cost_placeholder": "ادخل التكلفة",
+      "submit_button": "ارسال طلب",
+      "submitting": "جاري الإرسال..."
+    },
+    "commission": {
+      "total_amount": "المبلغ الاجمالي",
+      "enter_amount": "ادخل المبلغ",
+      "calculating_fees": "جاري حساب الرسوم...",
+      "original_amount": "المبلغ الأصلي: {amount} ريال",
+      "total_after_fees": "المبلغ الإجمالي بعد الرسوم: {amount} ريال",
+      "fee_amount": "مبلغ العمولة: {amount} ريال",
+      "pay": "دفع",
+      "processing_payment": "جاري الدفع...",
+      "validation": {
+        "max_amount": "المبلغ يجب ألا يتجاوز 1000000 ريال سعودي"
+      }
+    },
+    "wallet": {
+      "current_balance": "رصيدك الحالي هو",
+      "charging": "جاري الشحن...",
+      "charge": "شحن"
+    },
+    "errors": {
+      "enter_mobile": "يرجى إدخال رقم الجوال",
+      "login_required_password": "يرجى تسجيل الدخول قبل تغيير كلمة المرور.",
+      "change_password_failed": "فشل في تغيير كلمة المرور",
+      "change_password_error": "حدث خطأ أثناء تغيير كلمة المرور. الرجاء المحاولة مرة أخرى.",
+      "delete_account_failed": "فشل في حذف الحساب",
+      "delete_account_error": "حدث خطأ أثناء حذف الحساب. الرجاء المحاولة مرة أخرى.",
+      "logout_failed": "فشل في تسجيل الخروج",
+      "logout_error": "حدث خطأ أثناء تسجيل الخروج. الرجاء المحاولة مرة أخرى.",
+      "wallet_load_error": "حدث خطأ أثناء تحميل رصيد المحفظة",
+      "enter_valid_amount": "يرجى إدخال مبلغ صحيح",
+      "charge_wallet_error": "حدث خطأ أثناء شحن المحفظة",
+      "login_required_charge": "يرجى تسجيل الدخول لشحن المحفظة",
+      "calculate_fee_failed": "فشل في حساب الرسوم",
+      "calculate_fee_error": "حدث خطأ أثناء حساب الرسوم. الرجاء المحاولة مرة أخرى.",
+      "payment_failed": "فشل في عملية الدفع",
+      "payment_error": "حدث خطأ أثناء عملية الدفع. الرجاء المحاولة مرة أخرى.",
+      "send_complaint_failed": "فشل في إرسال الشكوى",
+      "send_complaint_error": "حدث خطأ أثناء إرسال الشكوى. الرجاء المحاولة مرة أخرى."
+    },
+    "success": {
+      "verification_code_sent": "تم إرسال رمز التحقق إلى رقم الجوال الحالي",
+      "code_verified_mobile_changed": "تم التحقق من الكود بنجاح وتم تغيير رقم الجوال",
+      "personal_info_updated": "تم تحديث البيانات الشخصية بنجاح",
+      "password_changed": "تم تغيير كلمة المرور بنجاح",
+      "account_deleted": "تم حذف الحساب بنجاح",
+      "logged_out": "تم تسجيل الخروج بنجاح",
+      "wallet_charged": "تم شحن المحفظة بنجاح",
+      "fee_paid": "تم الدفع بنجاح",
+      "subscription_successful": "تم الاشتراك بنجاح"
+    },
+    "cities": {
+      "riyadh": "الرياض",
+      "jeddah": "جدة",
+      "dammam": "الدمام",
+      "makkah": "مكة المكرمة",
+      "medina": "المدينة المنورة"
+    },
+    "toast": {
+      "success": "نجح",
+      "error": "خطأ",
+      "warning": "تحذير"
+    },
+    "validation": {
+      "select_image": "الرجاء اختيار صورة",
+      "image_size": "حجم الصورة يجب أن يكون أقل من 5 ميجابايت",
+      "verification_code_length": "يرجى إدخال رمز التحقق المكون من 4 أرقام",
+      "valid_mobile": "يرجى إدخال رقم جوال صحيح (9 أرقام)",
+      "password_min_length": "يجب أن تتكون كلمة المرور من 8 أحرف أو أرقام"
+    },
+    "faq": {
+      "loading": "جاري التحميل...",
+      "retry": "إعادة المحاولة",
+      "empty": "لا توجد أسئلة متكررة حالياً"
+    }
+  },
+  "my-consultation": {
+    "tabs": {
+      "new": "جديدة",
+      "current": "حالية",
+      "finished": "منتهية",
+      "canceled": "ملغية"
+    },
+    "loading": "جاري التحميل...",
+    "empty_state": "لا توجد طلبات في هذا القسم",
+    "labels": {
+      "order_number": "رقم الطلب",
+      "status": "حالة الطلب",
+      "department": "القسم",
+      "course_name": "اسم الدورة",
+      "location": "موقع الانعقاد",
+      "price": "سعر الدورة"
+    },
+    "status": {
+      "new": "معلق",
+      "current": "تم القبول",
+      "completed": "منتهي",
+      "canceled": "ملغي",
+      "unknown": "غير محدد"
+    },
+    "errors": {
+      "unauthenticated": "يرجى اعادة تسجيل الدخول",
+      "fetch_failed": "فشل في جلب الطلبات",
+      "generic": "حدث خطأ أثناء جلب الطلبات"
+    },
+    "fallbacks": {
+      "order_number": "غير محدد",
+      "department": "دورات وطني"
+    },
+    "detail": {
+      "breadcrumb_root": "استشاراتي",
+      "breadcrumb_order": "رقم الطلب",
+      "course_fallback": "دورة الاستزراع المائي",
+      "description_title": "وصف الطلب",
+      "rating_button": "تقييم",
+      "rating_title": "تقييم الخدمة",
+      "rating_username": "اسم المستخدم",
+      "rating_placeholder": "اكتب تقييمك",
+      "rating_submit": "تقييم",
+      "rating_submitting": "جاري التقييم...",
+      "rating_score": "{score}.0",
+      "payment_title": "تحديد طريقة الدفع",
+      "payment_wallet": "المحفظة",
+      "payment_electronic": "دفع الكتروني",
+      "payment_confirm": "تأكيد",
+      "payment_processing": "جاري المعالجة...",
+      "cancel_button": "الغاء الطلب",
+      "cancel_processing": "جاري الإلغاء...",
+      "cancel_title": "إلغاء الطلب",
+      "cancel_prompt": "يرجى اختيار سبب إلغاء الطلب:",
+      "cancel_confirm": "تأكيد الإلغاء",
+      "cancel_close": "إلغاء",
+      "pay_button": "دفع",
+      "warnings": {
+        "select_reason": "يرجى اختيار سبب الإلغاء",
+        "select_payment": "يرجى اختيار طريقة الدفع",
+        "select_rating": "يرجى اختيار التقييم وكتابة التعليق"
+      },
+      "errors": {
+        "fetch_order": "فشل في جلب بيانات الطلب",
+        "load_order": "حدث خطأ أثناء تحميل الطلب. الرجاء المحاولة مرة أخرى.",
+        "cancel": "فشل في إلغاء الطلب",
+        "cancel_generic": "حدث خطأ أثناء إلغاء الطلب",
+        "pay": "فشل في معالجة الدفع",
+        "pay_generic": "حدث خطأ أثناء معالجة الدفع",
+        "rating_invalid_id": "معرف الطلب غير صحيح",
+        "rating_submit": "فشل في إرسال التقييم",
+        "rating_generic": "حدث خطأ أثناء إرسال التقييم. الرجاء المحاولة مرة أخرى.",
+        "unauthenticated_rating": "يرجى تسجيل الدخول لإرسال التقييم"
+      },
+      "success": {
+        "cancelled": "تم إلغاء الطلب بنجاح",
+        "paid": "تم معالجة الدفع بنجاح",
+        "rated": "تم إرسال التقييم بنجاح"
+      },
+      "toasts": {
+        "error": "خطأ",
+        "success": "تم",
+        "warning": "تنبيه"
+      }
+    }
+  },
+  "merchant": {
+    "breadcrumb": {
+      "current": "التاجر"
+    },
+    "actions": {
+      "report": "إبلاغ",
+      "follow": "متابعة",
+      "unfollow": "الغاء المتابعة",
+      "follow_loading": "جاري التحميل...",
+      "whatsapp": "محادثة واتس اب"
+    },
+    "labels": {
+      "consultation_price": "سعر الاستشارة",
+      "default_location": "الرياض - الدرعية - الهنوف"
+    },
+    "reviews": {
+      "title": "التعليقات",
+      "placeholder": "اكتب تقييمك هنا...",
+      "submit": "تقييم",
+      "new_user": "مستخدم جديد",
+      "labels": {
+        "very_bad": "سيء",
+        "bad": "مقبول",
+        "good": "جيد",
+        "very_good": "جيد جداً",
+        "excellent": "ممتاز"
+      },
+      "validation": {
+        "select_rating": "الرجاء اختيار التقييم (عدد النجوم) أولاً",
+        "enter_comment": "الرجاء كتابة تعليق"
+      },
+      "success": {
+        "added": "تم إضافة التقييم بنجاح"
+      },
+      "errors": {
+        "add_failed": "فشل في إضافة التقييم",
+        "add_generic": "حدث خطأ أثناء إضافة التقييم"
+      }
+    },
+    "toasts": {
+      "warning": "تنبيه",
+      "error": "خطأ",
+      "success": "نجح"
+    },
+    "errors": {
+      "login_required": "يرجى تسجيل الدخول لعرض بيانات التاجر",
+      "fetch_failed": "فشل في جلب بيانات التاجر",
+      "fetch_generic": "حدث خطأ أثناء جلب بيانات التاجر"
+    },
+    "follow": {
+      "success_follow": "تمت المتابعة بنجاح",
+      "success_unfollow": "تم إلغاء المتابعة بنجاح",
+      "errors": {
+        "update_failed": "فشل في تحديث حالة المتابعة",
+        "update_generic": "حدث خطأ أثناء تحديث حالة المتابعة"
+      }
+    },
+    "payment": {
+      "success": "تم بدء عملية الدفع بنجاح",
+      "errors": {
+        "failed": "فشل في بدء عملية الدفع",
+        "generic": "حدث خطأ أثناء بدء عملية الدفع. الرجاء المحاولة مرة أخرى."
+      }
+    },
+    "tabs": {
+      "benefits": "منافع الوطني",
+      "experts": "خبراء وطني",
+      "courses": "دورات وطني"
+    },
+    "product_tabs": {
+      "all": "الكل",
+      "section1": "القسم الاول",
+      "section2": "القسم الثاني",
+      "section3": "القسم الثالث"
+    }
+  },
+  "services": {
+    "loading": "جاري التحميل...",
+    "no_items": "لا توجد عناصر متاحة حالياً",
+    "all_regions": "كل المناطق",
+    "filter": "تصفية",
+    "show_map": "عرض الخريطة",
+    "show_list": "عرض القائمة",
+    "show_grid": "عرض الشبكة",
+    "regions": "المناطق",
+    "price": "السعر",
+    "highest_price": "الاعلي سعر",
+    "lowest_price": "الاقل سعر",
+    "rating": "التقييم",
+    "highest_rating": "الاعلي تقييم",
+    "lowest_rating": "الاقل تقييم",
+    "city": "المدينة",
+    "select_city": "اختر المدينة",
+    "nearest": "الاقرب",
+    "select_location": "تحديد الموقع",
+    "latest": "الاحدث",
+    "login_required": "يجب تسجيل الدخول أولاً",
+    "login": "تسجيل",
+    "all": "الكل",
+    "consultation_price": "سعر الاستشارة",
+    "follow": "متابعة",
+    "user": "مستخدم",
+    "time_ago": {
+      "less_than_hour": "منذ أقل من ساعة",
+      "hours": "منذ {count} ساعة",
+      "days": "منذ {count} يوم",
+      "weeks": "منذ {count} أسبوع",
+      "default": "منذ ٦ ساعات"
+    },
+    "fallback_tabs": {
+      "home": "الرئيسية",
+      "benefits": "منافع الوطني",
+      "experts": "خبراء وطني",
+      "courses": "دورات وطني"
+    }
+  },
+  "chat": {
+    "title": "الرسائل",
+    "loading": "جاري التحميل...",
+    "loading_messages": "جاري تحميل الرسائل...",
+    "retry": "إعادة المحاولة",
+    "no_conversations": "لا توجد محادثات",
+    "no_messages": "لا توجد رسائل بعد",
+    "select_conversation": "اختر محادثة",
+    "online_now": "متصل الآن",
+    "connected_websocket": "متصل عبر WebSocket",
+    "using_polling": "استخدام Polling",
+    "live": "⚡ مباشر",
+    "polling": "🔄 Polling",
+    "now": "الآن",
+    "type_message": "اكتب رسالتك هنا...",
+    "user": "مستخدم",
+    "errors": {
+      "login_required": "يرجى تسجيل الدخول للوصول إلى المحادثات",
+      "login_again": "يرجى إعادة تسجيل الدخول",
+      "load_conversations_failed": "فشل في تحميل المحادثات",
+      "load_conversations_error": "حدث خطأ أثناء تحميل المحادثات. يرجى المحاولة مرة أخرى.",
+      "login_required_messages": "يرجى تسجيل الدخول",
+      "create_conversation_failed": "فشل في إنشاء المحادثة",
+      "create_conversation_error": "حدث خطأ أثناء إنشاء المحادثة",
+      "login_required_create": "يرجى تسجيل الدخول لإنشاء محادثة",
+      "send_message_failed": "فشل في إرسال الرسالة",
+      "send_message_error": "حدث خطأ أثناء إرسال الرسالة",
+      "login_required_send": "يرجى تسجيل الدخول لإرسال الرسائل"
+    }
+  },
+  "report_modal": {
+    "reason_label": "سبب البلاغ",
+    "reason_placeholder": "سبب البلاغ",
+    "details_label": "تفاصيل البلاغ",
+    "details_placeholder": "تفاصيل البلاغ",
+    "submit": "ارسال"
+  },
+  "share_modal": {
+    "title": "مشاركة المنتج",
+    "close": "إغلاق",
+    "link_label": "رابط المنتج",
+    "copy": "نسخ الرابط",
+    "copied": "تم النسخ",
+    "share_via": "مشاركة عبر",
+    "success": "نجح",
+    "error": "خطأ",
+    "copy_success": "تم نسخ الرابط بنجاح",
+    "copy_failed": "فشل في نسخ الرابط"
+  },
+  "product": {
+    "loading": "جاري التحميل...",
+    "breadcrumb": {
+      "product": "المنتج",
+      "tabs": {
+        "home": "الرئيسية",
+        "benefits": "منافع الوطني",
+        "experts": "خبراء وطني",
+        "courses": "دورات وطني",
+        "default": "المنتجات"
+      }
+    },
+    "seller": {
+      "location": "مدينة الرياض",
+      "whatsapp": "محادثة واتس اب",
+      "phone": "رقم جوال المعلن"
+    },
+    "actions": {
+      "message": "مراسلة",
+      "report": "ابلاغ",
+      "share": "مشاركة",
+      "follow": "متابعة",
+      "unfollow": "الغاء المتابعة",
+      "loading": "جاري التحميل..."
+    },
+    "details": {
+      "location1": "الرياض - الدرعية - الهنوف",
+      "location2": "٢١ شارع إبراهيم الزاوي الرياض",
+      "date_time": "١٣/٤/٢٠٢٥ - ١٠:٠٩ ص"
+    },
+    "toasts": {
+      "warning": "تحذير",
+      "error": "خطأ",
+      "success": "نجح",
+      "auth_error": "خطأ في المصادقة"
+    },
+    "errors": {
+      "login_required_report": "يجب تسجيل الدخول لتقديم بلاغ",
+      "report_failed": "فشل في إرسال البلاغ",
+      "report_generic": "حدث خطأ أثناء إرسال البلاغ. حاول مرة أخرى.",
+      "login_required_follow": "يجب تسجيل الدخول لمتابعة المستخدمين",
+      "follow_update_failed": "فشل في تحديث حالة المتابعة",
+      "follow_update_generic": "حدث خطأ أثناء تحديث حالة المتابعة. الرجاء المحاولة مرة أخرى.",
+      "auth_required": "يجب تسجيل الدخول من خلال واجهة برمجة التطبيقات. الرجاء تسجيل الدخول أولاً."
+    },
+    "success": {
+      "report_sent": "تم إرسال البلاغ بنجاح",
+      "follow_success": "تم المتابعة بنجاح",
+      "unfollow_success": "تم إلغاء المتابعة بنجاح"
+    }
+  },
+  "notification": "اشعار",
+  "error": "خطأ"
+}
